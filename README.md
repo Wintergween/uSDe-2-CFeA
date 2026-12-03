@@ -16,7 +16,7 @@ An open-source hardware adapter that allows the use of **microSD Express** cards
 
 ## 📷 Compatibility & Testing
 
-Tested on a **Sony A7M5** using the following cards:
+Tested on a **Sony A7 V** using the following cards:
 
 * **SanDisk microSD Express Card for Nintendo Switch 2** (256GB) [SDSQXFN-256G-GR6ZN]
 * **Biwin Amber ME300** (256GB)
