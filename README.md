@@ -79,7 +79,7 @@ The printable files are located in `Mechanical/Printables/` in both `.step` and 
 * **Target Printer:** Bambu Lab A1 mini
 * **Filament:** iPCON PC-CF (Polycarbonate Carbon Fibre)
 * **Nozzle Size:** 0.4 mm Hardened Steel
-* **Build Plate:** Textured PEI with PVA Glue applied
+* **Build Plate:** Textured PEI with Glue Stick (PVA/PVP) applied
 
 ## 🔧 Assembly
 
